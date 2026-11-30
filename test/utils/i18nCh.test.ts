@@ -9,6 +9,14 @@ describe("i18nCh", () => {
     const lang = "en";
     const locales = i18nCh.getInstance(localesFolder);
 
+    it("should load resource bundles synchronously during initialisation", () => {
+        jest.isolateModules(() => {
+            const freshI18nCh = require("../../src/utils/i18nCh").default;
+            const freshLocales = freshI18nCh.getInstance(localesFolder);
+            expect(freshLocales.getResourceBundle(lang, "file1").fixedText).toBe("Apply to strike off and dissolve a company");
+        });
+    });
+
     it("should resolve fixedText key from test locales", async () => {
 
         const fieldName = "fixedText";

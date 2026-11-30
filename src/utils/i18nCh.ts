@@ -30,7 +30,7 @@ export default class i18nCh {
          this.i18nInst
          .use(Backend)
          .init({
-            initImmediate: false, // false = will load the resources synchronously
+            initAsync: false, // false = will load the resources synchronously
             ns: nameSpaces,
             partialBundledLanguages: true,
             lng: lang,
