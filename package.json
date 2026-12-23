@@ -43,7 +43,7 @@
     "eslint": "10.8.0",
     "govuk-frontend-6-0-0": "npm:govuk-frontend@6.0.0",
     "jest": "^30.4.2",
-    "jest-environment-jsdom": "^30.4.1",
+    "jest-environment-jsdom": "^30.5.2",
     "nunjucks": "^3.2.4",
     "ts-jest": "^29.4.12",
     "typescript": "^5.4.2",
@@ -55,7 +55,8 @@
   "overrides": {
       "js-yaml": "^4.1.0",
       "glob": "^14.0.2",
-      "minimatch": "^11.0.1"
+      "minimatch": "^11.0.1",
+      "parse5": "8.1.1"
   },
   "bugs": {
     "url": "https://github.com/companieshouse/ch-node-utils/issues"
